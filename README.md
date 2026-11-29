@@ -19,6 +19,3 @@ React 18, Vite, Web Speech API, MyMemory Translation API (no key, free daily lim
 npm install
 npm run dev
 ```
-
-## Deploy
-Build command `npm run build`, output directory `dist` (Netlify or Vercel).
