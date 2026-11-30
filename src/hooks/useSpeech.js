@@ -29,13 +29,14 @@ export function useSpeech(onResult, lang = "en-US") {
       onResultRef.current(transcript);
     };
     rec.onerror = (event) => {
-      setError(
-        event.error === "not-allowed"
-          ? "Microphone access was blocked. Allow it in the browser settings."
-          : `Voice input failed (${event.error}).`
-      );
-      setListening(false);
+    const messages = {
+      "not-allowed": "Microphone access was blocked. Allow it in the browser settings.",
+      "network": "Voice input couldn't reach the speech service. It works in Chrome and Edge, but not in Brave or Firefox. Also try turning off any VPN or ad blocker.",
+      "no-speech": "I didn't hear anything. Try again.",
     };
+    setError(messages[event.error] || `Voice input failed (${event.error}).`);
+    setListening(false);
+  };
     rec.onend = () => setListening(false);
 
     recognitionRef.current = rec;
