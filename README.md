@@ -2,8 +2,15 @@
 
 Type or speak in English and get translations in several languages at once.
 
-**Live demo:** 
+<<<<<<< HEAD
+**Live demo:**
+=======
+**Live demo:**
+
+> > > > > > > 9c4b215 (Updated README.md)
+
 ## Features
+
 - Text input or voice input (Web Speech API, works best in Chrome and Edge)
 - Pick the languages to translate into
 - All translations requested in parallel with `Promise.all`
@@ -12,9 +19,11 @@ Type or speak in English and get translations in several languages at once.
 - Responsive layout, light and dark mode
 
 ## Tech
+
 React 18, Vite, Web Speech API, MyMemory Translation API (no key, free daily limit)
 
 ## Run locally
+
 ```bash
 npm install
 npm run dev
