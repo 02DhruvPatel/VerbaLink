@@ -2,15 +2,9 @@
 
 Type or speak in English and get translations in several languages at once.
 
-<<<<<<< HEAD
-**Live demo:**
-=======
-**Live demo:**
-
-> > > > > > > 9c4b215 (Updated README.md)
+Live link: https://verbalink.netlify.app/
 
 ## Features
-
 - Text input or voice input (Web Speech API, works best in Chrome and Edge)
 - Pick the languages to translate into
 - All translations requested in parallel with `Promise.all`
